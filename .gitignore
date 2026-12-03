@@ -1,4 +1,8 @@
-.claude/
+.claude/*
+!.claude/settings.json
+!.claude/hooks/
+!.claude/skills/
+graphify-out/
 .DS_Store
 .idea/
 .project
