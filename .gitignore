@@ -2,6 +2,7 @@
 !.claude/settings.json
 !.claude/hooks/
 !.claude/skills/
+!.claude/commands/
 graphify-out/
 .DS_Store
 .idea/
